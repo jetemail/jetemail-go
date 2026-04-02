@@ -14,8 +14,8 @@ type BatchSendRequest struct {
 
 // BatchSendResponse is the response from the batch email endpoint.
 type BatchSendResponse struct {
-	Summary BatchSummary        `json:"summary"`
-	Results []BatchResultItem   `json:"results"`
+	Summary BatchSummary      `json:"summary"`
+	Results []BatchResultItem `json:"results"`
 }
 
 // BatchSummary contains counts for the batch operation.
@@ -27,10 +27,10 @@ type BatchSummary struct {
 
 // BatchResultItem represents the result of a single email in a batch.
 type BatchResultItem struct {
-	Status   string           `json:"status"`
-	Id       string           `json:"id,omitempty"`
-	Response string           `json:"response,omitempty"`
-	Error    string           `json:"error,omitempty"`
+	Status   string            `json:"status"`
+	Id       string            `json:"id,omitempty"`
+	Response string            `json:"response,omitempty"`
+	Error    string            `json:"error,omitempty"`
 	Email    *SendEmailRequest `json:"email,omitempty"`
 }
 

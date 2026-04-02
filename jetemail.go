@@ -21,8 +21,8 @@ const (
 
 // Client is the JetEmail API client.
 type Client struct {
-	ApiKey  string
-	BaseURL string
+	ApiKey     string
+	BaseURL    string
 	HTTPClient *http.Client
 
 	Emails *EmailsSvc

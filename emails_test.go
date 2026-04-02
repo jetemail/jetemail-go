@@ -270,4 +270,3 @@ func TestSendEmailAPIError(t *testing.T) {
 		t.Errorf("expected message 'Invalid API key', got %s", apiErr.Message)
 	}
 }
-
